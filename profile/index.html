@@ -1,17 +1,17 @@
 ---
 layout: default
-title: Sharran M — Lead Software Engineer, Platform & Developer Experience
+title: Sharran M — Staff Site Reliability Engineer
 permalink: /profile/
 ---
 <div class="resume">
 
     <header>
       <div>
-        <p class="eyebrow">developer · platform engineer · systems tinkerer</p>
+        <p class="eyebrow">developer · site reliability engineer · systems tinkerer</p>
         <h1>Sharran M.</h1>
-        <p class="title">Lead Software Engineer · Platform Engineering & Developer Experience</p>
+        <p class="title">Staff Site Reliability Engineer</p>
         <p class="summary">
-          Staff+ platform engineer with 7+ years building developer platforms, infra automation, and internal tooling for ~1,000 engineers. I build systems that reduce cognitive load for product teams: CI/CD orchestration, infrastructure automation, migration tooling, and operational guardrails.
+          Staff Site Reliability Engineer with 7+ years of engineering experience. I build AWS and Kubernetes platforms and self-service tooling for ~1,000 engineers. I build CI/CD systems, automate infrastructure, and add operational guardrails so product teams can ship reliably. After more than four years of partnership with engineering teams, I’m expanding that work to include Infrastructure Security and Compliance teams.
         </p>
       </div>
       <div class="contact" aria-label="Contact information">
@@ -23,24 +23,25 @@ permalink: /profile/
           <a href="https://linkedin.com/in/sharran-m">linkedin.com/in/sharran-m</a>
           <a href="https://github.com/msharran">github.com/msharran</a>
         </div>
+        <a class="button resume-download" href="{{ '/assets/resume/sharran-m-resume.pdf' | relative_url }}" download>Download PDF</a>
       </div>
     </header>
 
     <div class="metrics" aria-label="Recent platform highlights">
       <div class="metric">
+        <span class="value">~US$612K</span>
+        <span class="label">Projected annual egress savings</span>
+        <span class="detail">Infrastructure cost avoided versus a managed firewall.</span>
+      </div>
+      <div class="metric">
+        <span class="value">100%</span>
+        <span class="label">Pulumi migration complete</span>
+        <span class="detail">973 in-scope services moved off AWS CloudFormation.</span>
+      </div>
+      <div class="metric">
         <span class="value">55%</span>
         <span class="label">CI/CD latency reduction</span>
         <span class="detail">18 min → 8 min across ECS, EKS, and Lambda workflows.</span>
-      </div>
-      <div class="metric">
-        <span class="value">1 config</span>
-        <span class="label">on-demand EKS path</span>
-        <span class="detail"><code>deployment_platform: eks</code> enabled opt-in Kubernetes deployments.</span>
-      </div>
-      <div class="metric">
-        <span class="value">900+</span>
-        <span class="label">services migrated to Pulumi</span>
-        <span class="detail">Migrated 900+ of 1,400 services in 5 months after the migration had stalled.</span>
       </div>
       <div class="metric">
         <span class="value">40%</span>
@@ -55,7 +56,7 @@ permalink: /profile/
         <div class="section-note">Impact-first systems engineering</div>
       </div>
       <p class="profile">
-        Recent work includes fleet-scale Pulumi migration, an EKS platform adopted on demand for persistent/data workloads, CI/CD performance optimization, webhook-driven GitHub Checks, and self-service infrastructure systems that reduce downtime, lead time, and manual coordination across platform teams.
+        Recent work spans fleet-scale Pulumi migration, AWS egress security, an opt-in EKS platform for persistent workloads, faster CI/CD, webhook-driven GitHub Checks, and self-service infrastructure.
       </p>
     </section>
 
@@ -67,12 +68,13 @@ permalink: /profile/
 
       <article class="entry">
         <div class="entry-head">
-          <div class="role">Lead Software Engineer, Platform Engineering — CRED</div>
-          <div class="meta">Jan 2023–Present · Promoted Apr 2025</div>
+          <div class="role">CRED — Site Reliability Engineering</div>
+          <div class="meta">Jan 2023–Present · L4 → L5 in Apr 2025 (IC leadership)</div>
         </div>
         <ul>
+          <li><strong>CloudFormation-to-Pulumi migration:</strong> Led the migration to <strong>100% completion across 973 in-scope services</strong> using automated code generation and phased Route 53 traffic cutovers. Standardized infrastructure on Pulumi, giving engineering teams a common foundation for agentic CI/CD and EKS deployments.</li>
+          <li><strong>AWS egress security:</strong> Built outbound traffic controls for regulated AWS accounts in partnership with Infrastructure Security and Compliance, without requiring application changes. The Go-based design uses nftables and Envoy and is projected to avoid <strong>~US$612K in annual infrastructure costs</strong> compared with a managed firewall.</li>
           <li><strong>CI/CD performance:</strong> Re-architected the global delivery pipeline with parallel stages, persistent artifact caching, and optimized S3 staging, cutting end-to-end latency <strong>55% (18 min → 8 min)</strong> across ECS, EKS, and Lambda workflows.</li>
-          <li><strong>Pulumi migration at fleet scale:</strong> Migrated <strong>900+ of 1,400 services</strong> to Pulumi in 5 months, reviving a stalled migration with automated CloudFormation→Pulumi code generation, dependency-graph inference, Route53 weight-stepping rollout, and LLM-assisted review steps.</li>
           <li><strong>EKS platform:</strong> Built an opt-in ECS→EKS path through one config change (<code>deployment_platform: eks</code>), supporting stateless services and StatefulSet-backed persistent workloads such as event logging and ingestion services. The platform was widely adopted for persistent workloads by data platform and database teams, and used Pulumi Helm deployments to self-host Cassandra, Karpenter, and Istio Gateway through the same in-house YAML interface teams already used for ECS.</li>
           <li><strong>CI/CD quality guardrails:</strong> Stabilized legacy Bash, Go, and Python CI/CD systems by introducing unit tests across critical execution paths, reducing recurring downtime from <strong>3–4 incidents/month to near zero</strong>.</li>
           <li><strong>GitHub Checks modernization:</strong> Centralized legacy CI validation into a webhook-driven GitHub Checks service with <strong>zero per-repository developer configuration</strong>, improving feedback quality and raising DevEx satisfaction by <strong>40%</strong>.</li>
@@ -84,21 +86,12 @@ permalink: /profile/
 
       <article class="entry">
         <div class="entry-head">
-          <div class="role">Senior Software Engineer, Site Reliability — Freshworks</div>
-          <div class="meta">Jun 2022–Dec 2022</div>
+          <div class="role">Freshworks — Cloud Infrastructure &amp; Site Reliability</div>
+          <div class="meta">Aug 2021–Dec 2022 · Software Engineer → Senior Software Engineer in Jun 2022</div>
         </div>
         <ul>
           <li><strong>Async operators:</strong> Extended Kubernetes operators with asynchronous reconciliation to sync AWS Secrets Manager → Lambda via a custom CRD, enabling automated secret rotation for serverless workloads.</li>
           <li><strong>Developer tooling:</strong> Built <code>secretctl</code>, a Go CLI that gave developers a kubectl-like workflow for secrets and replaced ticket-driven operations with self-service.</li>
-        </ul>
-      </article>
-
-      <article class="entry">
-        <div class="entry-head">
-          <div class="role">Software Engineer, Cloud Infrastructure — Freshworks</div>
-          <div class="meta">Aug 2021–Jun 2022</div>
-        </div>
-        <ul>
           <li><strong>Self-service VPC pipeline:</strong> Authored AWS CDK provisioning that cut infrastructure request turnaround from days to minutes.</li>
           <li><strong>Teleport at scale:</strong> Automated Teleport access-proxy deployment across <strong>180+ AWS accounts</strong> via a Go-based Jenkins pipeline.</li>
         </ul>
@@ -123,8 +116,8 @@ permalink: /profile/
       </div>
       <ul class="compact">
         <li><strong>Mentorship:</strong> Mentored 11+ engineers across CRED and Freshworks; led a 5-person team (2 juniors, 3 interns) on the Pulumi migration.</li>
-        <li><strong>Career outcomes:</strong> Sponsored one promotion from L3 to L4 and nominated 3 interns for full-time conversion based on demonstrable impact.</li>
-        <li><strong>Cross-org influence:</strong> Re-established a repeatable migration pattern that is now used by the SRE team without escalation.</li>
+        <li><strong>Career outcomes:</strong> Sponsored two promotions (one L3 → L4 and one L4 → L5) and nominated three interns for full-time conversion.</li>
+        <li><strong>Cross-org influence:</strong> Partnered with engineering teams as stakeholders and internal customers, and coordinated the rollout with application owners and SRE. My team audited traffic for <strong>1,737 services across 16 AWS environments</strong> and found <strong>91 services</strong> missing from the migration tracker.</li>
       </ul>
     </section>
 
@@ -156,7 +149,7 @@ permalink: /profile/
           </div>
           <ul class="compact">
             <li><strong>Redis-in-Zig:</strong> High-performance Redis server in Zig; featured as the reference solution by CodingChallengesFYI. <a href="https://github.com/CodingChallengesFYI/SharedSolutions/pull/457">PR</a></li>
-            <li><strong>CodingChallengesFYI:</strong> Zig and Rust implementations for strace, reverse proxy, load balancer, and a tiny Docker runtime. <a href="https://github.com/msharran/codingchallenges.fyi">repo</a> · <a href="/devlog/20260703-containers-from-scratch-rust-docker/">containers devlog</a></li>
+            <li><strong>CodingChallengesFYI:</strong> Zig and Rust implementations for strace, reverse proxy, load balancer, and a tiny Docker runtime. <a href="https://github.com/msharran/codingchallenges.fyi">repo</a> · <a href="https://msharran.github.io/devlog/20260703-containers-from-scratch-rust-docker/">containers devlog</a></li>
             <li><strong>eBPF egress monitor:</strong> Go + eBPF network egress monitor with DNS-aware trace output and a detailed devlog. <a href="https://msharran.github.io/devlog/20260701-ebpf-egress-monitor/">devlog</a></li>
             <li><strong>Protohackers:</strong> Network-protocol challenge solutions in Go. <a href="http://github.com/msharran/protohackers.com">repo</a></li>
           </ul>

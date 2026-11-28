@@ -204,18 +204,22 @@ img, video, svg { max-width: 100%; }
 @media print {
   :root, :root[data-theme="light"] { --page: #fff; --text: #1a1a1a; --display: #000; --muted: #555; --surface: #f5f5f5; --edge: #ccc; --border: #ddd; --medium: 9pt; --small: 7pt; --large: 26pt; color-scheme: light; }
   @page { size: A4; margin: 12mm; }
-  .site-header, .site-footer, .skip-link { display: none; }
+  .site-header, .site-footer, .skip-link, .resume .resume-download { display: none; }
   .site-frame { padding: 0; }
   .page-content { padding: 0; }
   .resume header { grid-template-columns: 2fr 1fr; gap: 24px; }
   .resume h1 { margin-bottom: 16px; }
   .resume p, .resume li { margin-bottom: 8px; }
-  .resume section, .resume .metrics { margin-top: 24px; margin-bottom: 24px; }
+  .resume .contact .row { margin-bottom: 8px; }
+  .resume section, .resume .metrics { margin-top: 18px; margin-bottom: 18px; }
   .resume .metrics { grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .resume .metric { padding-top: 12px; }
+  .resume .metric .value, .resume .metric .label { margin-bottom: 8px; }
   .resume .entry { margin-bottom: 16px; }
-  .resume .entry-head, .resume .section-head { margin-bottom: 12px; }
-  .resume .entry-head { flex-direction: column; gap: 4px; }
-  .entry, .metric { break-inside: avoid; }
+  .resume .entry-head, .resume .section-head { margin-bottom: 8px; }
+  .resume .entry-head { flex-direction: column; gap: 4px; break-after: avoid; }
+  .resume .skills, .resume .two-col { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 24px; }
+  .resume li, .resume .metric, .resume #skills { break-inside: avoid; }
   h2, h3, .section-head { break-after: avoid; }
   pre { white-space: pre-wrap; }
 }
