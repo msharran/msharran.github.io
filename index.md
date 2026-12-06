@@ -14,12 +14,12 @@ title: Sharran M
     <div class="featured-copy">
       <span class="eyebrow">Latest devlog · <time datetime="2026-12-06">06 Dec 2026</time></span>
       <h3>One TCP port, two HTTP verdicts</h3>
-      <p>Following a loopback connection through nftables to an HTTP route in Envoy.</p>
+      <p>Following a connection between two Linux VMs through nftables to an HTTP route in Envoy.</p>
       <span class="read-entry">Read entry <span aria-hidden="true">→</span></span>
     </div>
     <div class="flow" aria-hidden="true">
       <span class="flow-node">nftables</span>
-      <div class="flow-branches"><span>drop</span><span>redirect</span></div>
+      <div class="flow-branches"><span>reject SSH</span><span>redirect</span></div>
       <span class="flow-node">Envoy</span>
     </div>
   </a>
