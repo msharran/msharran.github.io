@@ -1,12 +1,13 @@
 {%- assign current_path = page.url | default: '/' -%}
 <header class="site-header">
-  <a class="brand" href="{{ '/' | relative_url }}" aria-label="Sharran M, home">SM<span aria-hidden="true"> / </span><span class="brand-name">Sharran M</span></a>
+  <a class="brand" href="{{ '/' | relative_url }}" aria-label="Sharran M, home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Sharran M</a>
   <nav class="site-nav" aria-label="Main navigation">
     {% assign paths = '/,/devlog/,/notes/,/profile/' | split: ',' %}
     {% assign labels = 'Intro,Devlog,Notes,Profile' | split: ',' %}
     {% for path in paths %}
-    <a href="{{ path | relative_url }}"{% if current_path == path or path != '/' and current_path contains path %} aria-current="page"{% endif %}>{{ labels[forloop.index0] }}</a>
+    <a href="{{ path | relative_url }}"{% if current_path == path or path != '/' and current_path contains path %} aria-current="page"{% endif %}><span>{{ labels[forloop.index0] }}</span></a>
     {% endfor %}
   </nav>
+  <div class="rail-lines" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   <button class="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false" hidden><span class="toggle-track" aria-hidden="true"></span><span class="theme-label">Light</span></button>
 </header>
