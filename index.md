@@ -10,19 +10,20 @@ title: Sharran M
 </section>
 <section class="home-section" aria-labelledby="latest-title">
   <div class="section-heading"><h2 id="latest-title">Recent field notes</h2><a href="{{ '/devlog/' | relative_url }}">All entries ↗</a></div>
-  <a class="featured-entry" href="{{ '/devlog/20261031-kube-proxy-iptables-nftables-from-go/' | relative_url }}">
+  <a class="featured-entry" href="{{ '/devlog/20261206-one-tcp-port-two-http-verdicts/' | relative_url }}">
     <div class="featured-copy">
-      <span class="eyebrow">Latest devlog · <time datetime="2026-10-31">31 Oct 2026</time></span>
-      <h3>How kube-proxy programs iptables and nftables from Go</h3>
-      <p>Following Go buffers and transactions through userspace tools to kernel networking rules.</p>
+      <span class="eyebrow">Latest devlog · <time datetime="2026-12-06">06 Dec 2026</time></span>
+      <h3>One TCP port, two HTTP verdicts</h3>
+      <p>Following a connection between two Linux VMs through nftables to an HTTP route in Envoy.</p>
       <span class="read-entry">Read entry <span aria-hidden="true">→</span></span>
     </div>
     <div class="flow" aria-hidden="true">
-      <span class="flow-node">kube-proxy</span>
-      <div class="flow-branches"><span>iptables-restore</span><span>nft -f -</span></div>
-      <span class="flow-node">Linux kernel</span>
+      <span class="flow-node">nftables</span>
+      <div class="flow-branches"><span>reject SSH</span><span>redirect</span></div>
+      <span class="flow-node">Envoy</span>
     </div>
   </a>
+  <a class="compact-entry" href="{{ '/devlog/20261031-kube-proxy-iptables-nftables-from-go/' | relative_url }}"><time datetime="2026-10-31">31 Oct 2026</time><span>How kube-proxy programs iptables and nftables from Go</span><span aria-hidden="true">↗</span></a>
   <a class="compact-entry" href="{{ '/devlog/20261005-learning-about-egress-security/' | relative_url }}"><time datetime="2026-10-05">05 Oct 2026</time><span>Learning about egress security</span><span aria-hidden="true">↗</span></a>
   <a class="compact-entry" href="{{ '/devlog/20260818-one-claude-md-many-harnesses/' | relative_url }}"><time datetime="2026-08-18">18 Aug 2026</time><span>One CLAUDE.md, many harnesses</span><span aria-hidden="true">↗</span></a>
   <a class="compact-entry" href="{{ '/devlog/20260818-two-to-one-dotfiles-cursor-cloud-agents/' | relative_url }}"><time datetime="2026-08-18">18 Aug 2026</time><span>2 → 1 dotfiles, done with Cursor Cloud Agents</span><span aria-hidden="true">↗</span></a>
