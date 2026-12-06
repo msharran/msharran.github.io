@@ -5,8 +5,8 @@ permalink: /devlog/
 ---
 
 <section class="devlog" aria-labelledby="devlog-title">
-  <p class="eyebrow">01 / The working notebook</p>
-  <h1 id="devlog-title">Devlog<span class="hero-period">.</span></h1>
+  <p class="eyebrow">The working notebook</p>
+  <h1 id="devlog-title">Devlog</h1>
   <p class="index-intro">Systems built. Ideas tested. Lessons kept.<br>Notes from the workbench, in reverse chronological order.</p>
   <div class="index-label"><span>2026 / 11 entries</span><span>Latest first ↓</span></div>
 

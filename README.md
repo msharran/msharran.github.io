@@ -4,12 +4,10 @@ Personal devlog built with Jekyll and GitHub Pages.
 
 ## Design
 
-Nothing-inspired monochrome typography with Space Grotesk (Google Fonts) and
-Hack (cdnjs). The site starts in dark mode; the header switch saves a light or
-dark preference locally. The intro, archives, articles, notes, and profile share
-one responsive shell. The profile has a separate print treatment.
-
-[Visual review: desktop, mobile, dark, light, and before/after screenshots](docs/redesign/README.md).
+The dark-first layout pairs IBM Plex Serif headings with iA Writer Quattro prose,
+IBM Plex Sans, and Lilex interface and code text. Fonts are served locally. The
+navigation rail becomes a compact header on small screens, and the theme switch
+remembers the reader’s preference. The profile includes a print layout.
 
 ## Local development
 

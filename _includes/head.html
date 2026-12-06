@@ -7,10 +7,7 @@
     {%- assign asset_version = site.time | date: '%s' -%}
   {%- endunless -%}
   <script src="{{ '/assets/js/theme-init.js' | relative_url }}?v={{ asset_version }}"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/hack-font/3.3.0/web/hack.min.css">
+  <link rel="preload" href="{{ '/assets/fonts/plex/sans-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ asset_version }}">
   <script src="{{ '/assets/js/site.js' | relative_url }}?v={{ asset_version }}" defer></script>
   {%- feed_meta -%}
