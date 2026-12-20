@@ -164,21 +164,19 @@ img, svg, video { max-width: 100%; }
 .contact { font: .84rem/1.65 var(--mono); overflow-wrap: anywhere; }
 .contact .row { display: flex; flex-wrap: wrap; gap: 0 12px; margin-bottom: 8px; }
 .metrics, .skills, .two-col { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px 30px; }
-.metrics { grid-template-columns: repeat(4, minmax(0,1fr)); gap: 0; border: 1px solid var(--edge); background: var(--well); margin: 24px 0; }
-.metric { padding: 16px; border-inline-start: 1px solid var(--border); }
-.metric:first-child { border: 0; }
-.metric span, .skill strong { display: block; }
-.metric .value { color: var(--display); font: 400 clamp(1.3rem, 2.3vw, 2rem)/1.3 var(--serif); }
-.metric .label, .skill strong { font: var(--small)/1.6 var(--mono); margin: 10px 0; }
-.metric .detail { font-size: .92rem; color: var(--muted); }
+.metrics { gap: 20px; }
+.metric { padding: 20px; border: 1px solid var(--border); border-top: 3px solid var(--red); background: var(--well); }
+.metric + .metric { border-top-color: var(--blue); }
+.metric .label, .skill strong { display: block; font: var(--small)/1.6 var(--mono); margin-bottom: 8px; }
+.metric .value { font-weight: 600; margin-bottom: 4px; }
+.metric .detail { font-size: .92rem; color: var(--muted); margin: 0; }
 .resume section { padding-top: 28px; margin-top: 28px; }
 .section-head, .entry-head { margin-bottom: 14px; }
 .section-head h2 { margin: 0 0 4px; }
 .entry { margin-bottom: 28px; }
 .fineprint { color: var(--muted); }
 @media (max-width: 950px) {
-  .metrics { grid-template-columns: repeat(2, minmax(0,1fr)); }
-  .metric { border: 1px solid var(--border); }
+  .metrics { grid-template-columns: 1fr; }
   .resume header { grid-template-columns: 1fr; }
 }
 @media (max-width: 740px) {
@@ -213,23 +211,29 @@ img, svg, video { max-width: 100%; }
   .resume h1 { margin-bottom: 16px; }
   .resume p, .resume li { margin-bottom: 8px; }
   .resume .contact .row { margin-bottom: 8px; }
-  .resume section, .resume .metrics { margin-top: 18px; margin-bottom: 18px; }
-  .resume .metrics { grid-template-columns: repeat(4, 1fr); gap: 16px; }
-  .resume .metric { padding-top: 12px; }
-  .resume .metric .value, .resume .metric .label { margin-bottom: 8px; }
+  .resume section { margin: 12px 0; }
+  .resume .metrics { grid-template-columns: repeat(2, 1fr); gap: 14px; margin: 0; }
+  .resume .metric { padding: 10px; background: #f6f7f8; }
+  .resume .metric h3 { font-size: 13pt; }
+  .resume .metric .value { font: 600 10pt var(--sans); }
+  .resume .metric .detail { margin-bottom: 0; }
   .resume .entry { margin-bottom: 16px; }
   .resume .entry-head, .resume .section-head { margin-bottom: 8px; }
   .resume .entry-head { flex-direction: column; gap: 4px; break-after: avoid; }
-  .resume .skills, .resume .two-col { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 24px; }
+  .resume .skills, .resume .two-col { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 24px; }
+  .resume .skill strong { display: inline; margin-right: 4px; }
+  .resume .section-note { display: none; }
+  .resume .entry-head, .resume .entry + .entry { break-inside: avoid; }
   .resume li, .resume .metric, .resume #skills { break-inside: avoid; }
   h2, h3, .section-head { break-after: avoid; }
   pre { white-space: pre-wrap; }
   html, body { background: white; }
   .site-frame { display: block; min-height: 0; }
-  .site-header, .page-content::before { display: none; }
-  .page-content, .resume, .resume section, .metric { border: 0; padding: 0; }
-  .metrics, .metric { background: white; }
+  .page-content::before { margin-bottom: 12px; }
+  .page-content, .resume, .resume section { border: 0; padding: 0; }
+  .resume { line-height: 1.4; }
+  .resume ul { margin: 6px 0; }
   .resume h2 { font-size: 14pt; }
-  .resume .title, .role, .metric .value { font-size: 12pt; }
+  .resume .title, .role { font-size: 12pt; }
   .contact, .metric .detail { font-size: 8pt; }
 }
