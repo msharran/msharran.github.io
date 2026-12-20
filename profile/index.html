@@ -1,17 +1,17 @@
 ---
 layout: default
-title: Sharran M — Staff Site Reliability Engineer
+title: Sharran M — Staff Site Reliability Engineer, Network Security & Platform Engineering
 permalink: /profile/
 ---
 <div class="resume">
 
     <header>
       <div>
-        <p class="eyebrow">developer · site reliability engineer · systems tinkerer</p>
+        <p class="eyebrow">Network security · Platform engineering</p>
         <h1>Sharran M.</h1>
         <p class="title">Staff Site Reliability Engineer</p>
         <p class="summary">
-          Staff Site Reliability Engineer with 7+ years of engineering experience. I build AWS and Kubernetes platforms and self-service tooling for ~1,000 engineers. I build CI/CD systems, automate infrastructure, and add operational guardrails so product teams can ship reliably. After more than four years of partnership with engineering teams, I’m expanding that work to include Infrastructure Security and Compliance teams.
+          I have 8+ years of experience in software and infrastructure engineering. At CRED, I build platforms for ~1,000 engineers. I led the move from CloudFormation to Pulumi and designed a firewall that enforces outbound traffic policies without application changes.
         </p>
       </div>
       <div class="contact" aria-label="Contact information">
@@ -23,41 +23,29 @@ permalink: /profile/
           <a href="https://linkedin.com/in/sharran-m">linkedin.com/in/sharran-m</a>
           <a href="https://github.com/msharran">github.com/msharran</a>
         </div>
-        <a class="button resume-download" href="{{ '/assets/resume/sharran-m-resume.pdf' | relative_url }}" download>Download PDF</a>
+        {% assign asset_version = site.github.build_revision | default: site.time | url_encode %}
+        <a class="button resume-download" href="{{ '/assets/resume/sharran-m-resume.pdf' | relative_url }}?v={{ asset_version }}" download>Download PDF</a>
       </div>
     </header>
 
-    <div class="metrics" aria-label="Recent platform highlights">
-      <div class="metric">
-        <span class="value">~US$612K</span>
-        <span class="label">Projected annual egress savings</span>
-        <span class="detail">Infrastructure cost avoided versus a managed firewall.</span>
+    <section id="profile" aria-labelledby="impact-title">
+      <h2 id="impact-title">Selected work at CRED</h2>
+      <div class="metrics">
+        <article class="metric">
+          <p class="label">Network security</p>
+          <h3>AWS egress firewall</h3>
+          <p class="value">Millions of connections checked in week one</p>
+          <p>The firewall blocked about 2% of outbound connections from production data jobs under the new policy. Application teams kept their existing clients.</p>
+          <p class="detail">Monthly estimate for one production VPC at AWS list prices — ~$100/month for node compute versus ~$1,700/month for AWS Network Firewall endpoints and processing. This estimate excludes standby gateways and staff time.</p>
+        </article>
+        <article class="metric">
+          <p class="label">Platform engineering</p>
+          <h3>CloudFormation to Pulumi</h3>
+          <p class="value">100% cutover · ~970 services in scope</p>
+          <p>We moved every active service in scope to Pulumi. The platform gave teams self-service access to EKS deployments and environment replication.</p>
+          <p class="detail">Service teams ran more than five disaster recovery exercises. One business unit replicated its recovery environment the day after planning.</p>
+        </article>
       </div>
-      <div class="metric">
-        <span class="value">100%</span>
-        <span class="label">Pulumi migration complete</span>
-        <span class="detail">973 in-scope services moved off AWS CloudFormation.</span>
-      </div>
-      <div class="metric">
-        <span class="value">55%</span>
-        <span class="label">CI/CD latency reduction</span>
-        <span class="detail">18 min → 8 min across ECS, EKS, and Lambda workflows.</span>
-      </div>
-      <div class="metric">
-        <span class="value">40%</span>
-        <span class="label">DevEx satisfaction increase</span>
-        <span class="detail">Centralized legacy CI validation into GitHub Checks with zero repo-level config.</span>
-      </div>
-    </div>
-
-    <section id="profile">
-      <div class="section-head">
-        <h2>Profile</h2>
-        <div class="section-note">Impact-first systems engineering</div>
-      </div>
-      <p class="profile">
-        Recent work spans fleet-scale Pulumi migration, AWS egress security, an opt-in EKS platform for persistent workloads, faster CI/CD, webhook-driven GitHub Checks, and self-service infrastructure.
-      </p>
     </section>
 
     <section id="experience">
@@ -72,8 +60,8 @@ permalink: /profile/
           <div class="meta">Jan 2023–Present · L4 → L5 in Apr 2025 (IC leadership)</div>
         </div>
         <ul>
-          <li><strong>CloudFormation-to-Pulumi migration:</strong> Led the migration to <strong>100% completion across 973 in-scope services</strong> using automated code generation and phased Route 53 traffic cutovers. Standardized infrastructure on Pulumi, giving engineering teams a common foundation for agentic CI/CD and EKS deployments.</li>
-          <li><strong>AWS egress security:</strong> Built outbound traffic controls for regulated AWS accounts in partnership with Infrastructure Security and Compliance, without requiring application changes. The Go-based design uses nftables and Envoy and is projected to avoid <strong>~US$612K in annual infrastructure costs</strong> compared with a managed firewall.</li>
+          <li><strong>AWS egress firewall.</strong> Proposed running Envoy and nftables on existing NAT instances to meet an audit requirement. I worked with SRE and Security to weigh the cost of a separate fleet against the risk of sharing capacity with NAT. We rolled out controls to two of five VPCs, one staging and one production.</li>
+          <li><strong>Pulumi migration.</strong> Led a five-person team and set the migration sequence. We moved standard ECS services with their existing stateful dependencies first, deferred canaries and kept shared VPC changes separate. We shifted traffic gradually with Route 53 and automated rollback on error rate or p99 latency regressions.</li>
           <li><strong>CI/CD performance:</strong> Re-architected the global delivery pipeline with parallel stages, persistent artifact caching, and optimized S3 staging, cutting end-to-end latency <strong>55% (18 min → 8 min)</strong> across ECS, EKS, and Lambda workflows.</li>
           <li><strong>EKS platform:</strong> Built an opt-in ECS→EKS path through one config change (<code>deployment_platform: eks</code>), supporting stateless services and StatefulSet-backed persistent workloads such as event logging and ingestion services. The platform was widely adopted for persistent workloads by data platform and database teams, and used Pulumi Helm deployments to self-host Cassandra, Karpenter, and Istio Gateway through the same in-house YAML interface teams already used for ECS.</li>
           <li><strong>CI/CD quality guardrails:</strong> Stabilized legacy Bash, Go, and Python CI/CD systems by introducing unit tests across critical execution paths, reducing recurring downtime from <strong>3–4 incidents/month to near zero</strong>.</li>
@@ -117,7 +105,7 @@ permalink: /profile/
       <ul class="compact">
         <li><strong>Mentorship:</strong> Mentored 11+ engineers across CRED and Freshworks; led a 5-person team (2 juniors, 3 interns) on the Pulumi migration.</li>
         <li><strong>Career outcomes:</strong> Sponsored two promotions (one L3 → L4 and one L4 → L5) and nominated three interns for full-time conversion.</li>
-        <li><strong>Cross-org influence:</strong> Partnered with engineering teams as stakeholders and internal customers, and coordinated the rollout with application owners and SRE. My team audited traffic for <strong>1,737 services across 16 AWS environments</strong> and found <strong>91 services</strong> missing from the migration tracker.</li>
+        <li><strong>Migration oversight.</strong> Switched progress tracking from Git configuration to live AWS routing across ~15 environments. I worked with service owners to resolve deployment blockers and tracked retirements separately from cutovers.</li>
       </ul>
     </section>
 
@@ -129,6 +117,7 @@ permalink: /profile/
       <div class="skills">
         <div class="skill"><strong>Languages</strong> Go, Python, Ruby · Zig & Rust (exploring)</div>
         <div class="skill"><strong>Platform</strong> Kubernetes, EKS, Operators, client-go, Docker</div>
+        <div class="skill"><strong>Network security</strong> Envoy, nftables, VPC routing, NAT</div>
         <div class="skill"><strong>IaC</strong> Pulumi, Terraform, AWS CDK</div>
         <div class="skill"><strong>AWS</strong> EKS, ECS, Lambda, SQS, Route53, Secrets Manager</div>
         <div class="skill"><strong>Observability</strong> Datadog APM, Loki, Prometheus, Grafana</div>
