@@ -8,9 +8,13 @@ permalink: /devlog/
   <p class="eyebrow">The working notebook</p>
   <h1 id="devlog-title">Devlog</h1>
   <p class="index-intro">Systems built. Ideas tested. Lessons kept.<br>Notes from the workbench, in reverse chronological order.</p>
-  <div class="index-label"><span>2026 / 11 entries</span><span>Latest first ↓</span></div>
+  <div class="index-label"><span>2026 / 12 entries</span><span>Latest first ↓</span></div>
 
   <ol class="devlog-list">
+    <li class="devlog-item">
+      <time class="devlog-date" datetime="2026-12-06">December 6, 2026</time>
+      <a class="devlog-link" href="{{ '/devlog/20261206-one-tcp-port-two-http-verdicts/' | relative_url }}">One TCP port, two HTTP verdicts</a>
+    </li>
     <li class="devlog-item">
       <time class="devlog-date" datetime="2026-10-31">October 31, 2026</time>
       <a class="devlog-link" href="{{ '/devlog/20261031-kube-proxy-iptables-nftables-from-go/' | relative_url }}">How kube-proxy Programs iptables and nftables from Go</a>
